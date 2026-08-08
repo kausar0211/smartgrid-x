@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "lag_1h",
+    "mean_abs_shap": 1.514734414596453
+  },
+  {
+    "feature": "lag_2h",
+    "mean_abs_shap": 0.18597049653110623
+  },
+  {
+    "feature": "heat_index",
+    "mean_abs_shap": 0.17485623939485778
+  },
+  {
+    "feature": "hour_cos",
+    "mean_abs_shap": 0.12054018989009077
+  },
+  {
+    "feature": "rolling_max_24h",
+    "mean_abs_shap": 0.08214064464412854
+  },
+  {
+    "feature": "temp_discomfort",
+    "mean_abs_shap": 0.0684157942410038
+  },
+  {
+    "feature": "lag_3h",
+    "mean_abs_shap": 0.04804913798578548
+  },
+  {
+    "feature": "lag_24h",
+    "mean_abs_shap": 0.04393536648612885
+  },
+  {
+    "feature": "rolling_min_24h",
+    "mean_abs_shap": 0.04306026846658332
+  },
+  {
+    "feature": "temp_x_evening",
+    "mean_abs_shap": 0.042390631674591464
+  }
+]

@@ -1,0 +1,179 @@
+{
+  "version": "1.0.0",
+  "overload_threshold_mw": 44187.0,
+  "feature_cols": [
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "precipitation",
+    "cloud_cover",
+    "hour",
+    "dayofweek",
+    "month",
+    "quarter",
+    "dayofyear",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "dayofyear_sin",
+    "dayofyear_cos",
+    "evening_peak_weight",
+    "is_business_hours",
+    "season",
+    "is_holiday",
+    "is_pre_holiday",
+    "is_post_holiday",
+    "lag_1h",
+    "lag_2h",
+    "lag_3h",
+    "lag_6h",
+    "lag_12h",
+    "lag_24h",
+    "lag_48h",
+    "lag_168h",
+    "lag_336h",
+    "rolling_mean_6h",
+    "rolling_std_6h",
+    "rolling_mean_24h",
+    "rolling_std_24h",
+    "rolling_mean_48h",
+    "rolling_std_48h",
+    "rolling_mean_168h",
+    "rolling_std_168h",
+    "rolling_max_24h",
+    "rolling_min_24h",
+    "demand_trend",
+    "temp_squared",
+    "cooling_deg_hours",
+    "heating_deg_hours",
+    "temp_discomfort",
+    "heat_index",
+    "temp_x_evening",
+    "is_extreme_heat",
+    "is_extreme_cold",
+    "temp_lag_1h",
+    "temp_lag_3h",
+    "temp_lag_6h",
+    "temp_lag_24h",
+    "temp_rolling_mean_24h",
+    "temp_rolling_max_24h",
+    "heatwave_flag",
+    "temp_change_24h"
+  ],
+  "n_features": 61,
+  "forecaster": {
+    "path": "models/forecaster.pkl",
+    "explainer_path": "models/forecaster_explainer.pkl",
+    "best_iteration": 1000,
+    "test_metrics": {
+      "mae": 242.32,
+      "rmse": 326.0,
+      "mape": 0.7538,
+      "r2": 0.9973
+    },
+    "top_shap_features": [
+      {
+        "feature": "lag_1h",
+        "mean_abs_shap": 3952.124603373479
+      },
+      {
+        "feature": "lag_2h",
+        "mean_abs_shap": 551.3942084667651
+      },
+      {
+        "feature": "hour_cos",
+        "mean_abs_shap": 449.3610155295826
+      },
+      {
+        "feature": "lag_24h",
+        "mean_abs_shap": 281.1740044871846
+      },
+      {
+        "feature": "lag_168h",
+        "mean_abs_shap": 211.15698094712627
+      },
+      {
+        "feature": "hour",
+        "mean_abs_shap": 142.78560671449097
+      },
+      {
+        "feature": "is_business_hours",
+        "mean_abs_shap": 135.48938631880898
+      },
+      {
+        "feature": "heat_index",
+        "mean_abs_shap": 120.63505058399791
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 88.36051710795051
+      },
+      {
+        "feature": "lag_3h",
+        "mean_abs_shap": 78.65390234220314
+      }
+    ]
+  },
+  "classifier": {
+    "path": "models/classifier.pkl",
+    "explainer_path": "models/classifier_explainer.pkl",
+    "best_iteration": 176,
+    "threshold": 0.5,
+    "test_metrics": {
+      "roc_auc": 0.9996,
+      "avg_precision": 0.9923
+    },
+    "top_shap_features": [
+      {
+        "feature": "lag_1h",
+        "mean_abs_shap": 1.514734414596453
+      },
+      {
+        "feature": "lag_2h",
+        "mean_abs_shap": 0.18597049653110623
+      },
+      {
+        "feature": "heat_index",
+        "mean_abs_shap": 0.17485623939485778
+      },
+      {
+        "feature": "hour_cos",
+        "mean_abs_shap": 0.12054018989009077
+      },
+      {
+        "feature": "rolling_max_24h",
+        "mean_abs_shap": 0.08214064464412854
+      },
+      {
+        "feature": "temp_discomfort",
+        "mean_abs_shap": 0.0684157942410038
+      },
+      {
+        "feature": "lag_3h",
+        "mean_abs_shap": 0.04804913798578548
+      },
+      {
+        "feature": "lag_24h",
+        "mean_abs_shap": 0.04393536648612885
+      },
+      {
+        "feature": "rolling_min_24h",
+        "mean_abs_shap": 0.04306026846658332
+      },
+      {
+        "feature": "temp_x_evening",
+        "mean_abs_shap": 0.042390631674591464
+      }
+    ]
+  },
+  "training": {
+    "train_range": "2002-01-15 to 2015-12-31",
+    "valid_range": "2016-01-01 to 2017-12-31",
+    "test_range": "2018-01-01 to 2018-08-03",
+    "dataset": "PJM East Hourly + Open-Meteo Weather"
+  }
+}

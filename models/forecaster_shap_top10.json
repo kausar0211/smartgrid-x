@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "lag_1h",
+    "mean_abs_shap": 3952.124603373479
+  },
+  {
+    "feature": "lag_2h",
+    "mean_abs_shap": 551.3942084667651
+  },
+  {
+    "feature": "hour_cos",
+    "mean_abs_shap": 449.3610155295826
+  },
+  {
+    "feature": "lag_24h",
+    "mean_abs_shap": 281.1740044871846
+  },
+  {
+    "feature": "lag_168h",
+    "mean_abs_shap": 211.15698094712627
+  },
+  {
+    "feature": "hour",
+    "mean_abs_shap": 142.78560671449097
+  },
+  {
+    "feature": "is_business_hours",
+    "mean_abs_shap": 135.48938631880898
+  },
+  {
+    "feature": "heat_index",
+    "mean_abs_shap": 120.63505058399791
+  },
+  {
+    "feature": "hour_sin",
+    "mean_abs_shap": 88.36051710795051
+  },
+  {
+    "feature": "lag_3h",
+    "mean_abs_shap": 78.65390234220314
+  }
+]

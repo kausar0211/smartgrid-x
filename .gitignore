@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Models (too large for GitHub)
+models/*.pkl
+models/*.bin
+models/embeddings/
+models/shap_plots/
+
+# Data (too large)
+data/raw/
+data/processed/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Notes (personal)
+notes/
+
+# Misc
+.DS_Store
+*.log
+mlruns/
